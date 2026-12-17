@@ -45,6 +45,7 @@ export const enum CONFIG_KEYS {
 	DetailsEditing = 'detailsEditing',
 	DetailsIdling = 'detailsIdling',
 	Enabled = 'enabled',
+	HideRemoteSuffix = 'hideRemoteSuffix',
 	IdleTimeout = 'idleTimeout',
 	LargeImage = 'largeImage',
 	LargeImageIdling = 'largeImageIdling',

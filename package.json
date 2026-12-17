@@ -183,6 +183,11 @@
 						"default": [],
 						"description": "Patterns of workspaces to ignore"
 					},
+					"discord.hideRemoteSuffix": {
+						"type": "boolean",
+						"default": true,
+						"description": "Hides the remote suffix (e.g. [SSH 127.0.0.1]) that VS Code appends to the workspace name"
+					},
 					"discord.swapBigAndSmallImage": {
 						"type": "boolean",
 						"default": false,

@@ -12,6 +12,7 @@ type WorkspaceExtensionConfiguration = WorkspaceConfiguration & {
 	detailsEditing: string;
 	detailsIdling: string;
 	enabled: boolean;
+	hideRemoteSuffix: boolean;
 	idleTimeout: number;
 	largeImage: string;
 	largeImageIdling: string;
