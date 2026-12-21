@@ -49,7 +49,7 @@
 	},
 	"homepage": "https://github.com/iCrawl/discord-vscode#readme",
 	"dependencies": {
-		"@xhayper/discord-rpc": "^1.2.1",
+		"@xhayper/discord-rpc": "^1.5.1",
 		"dayjs": "^1.11.13",
 		"discord-rpc": "^4.0.1",
 		"lodash-es": "^4.17.21"
