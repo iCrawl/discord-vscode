@@ -1035,6 +1035,21 @@
 		".ipynb": {
 			"image": "jupyter"
 		},
+		".kea": {
+			"image": "text"
+		},
+		".keaos": {
+			"image": "text"
+		},
+		".keams": {
+			"image": "text"
+		},
+		".keafile": {
+			"image": "text"
+		},
+		".dafuqmeta": {
+			"image": "text"
+		},
 		"/\\.kt[ms]?$/i": {
 			"image": "kotlin"
 		},
