@@ -115,6 +115,11 @@
 				"title": "Discord Presence Configuration",
 				"type": "object",
 				"properties": {
+					"discord.clientId": {
+						"type": "string",
+						"default": "1588462511211159717",
+						"description": "Discord Application Client ID used for Rich Presence"
+					},
 					"discord.enabled": {
 						"type": "boolean",
 						"default": true,

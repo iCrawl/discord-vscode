@@ -10,8 +10,12 @@ import { getConfig, getGit } from './util';
 const statusBarIcon: StatusBarItem = window.createStatusBarItem(StatusBarAlignment.Left);
 statusBarIcon.text = '$(pulse) Connecting to Discord...';
 
-let rpc = new Client({ transport: { type: 'ipc' }, clientId: CLIENT_ID });
 const config = getConfig();
+
+let rpc = new Client({
+	transport: { type: 'ipc' },
+	clientId: config[CONFIG_KEYS.ClientId] || CLIENT_ID,
+});
 
 let state = {};
 let idle: NodeJS.Timeout | undefined;
@@ -32,7 +36,10 @@ async function sendActivity() {
 
 async function login() {
 	log(LogLevel.Info, 'Creating discord-rpc client');
-	rpc = new Client({ transport: { type: 'ipc' }, clientId: CLIENT_ID });
+	rpc = new Client({
+		transport: { type: 'ipc' },
+		clientId: config[CONFIG_KEYS.ClientId] || CLIENT_ID,
+	});
 
 	rpc.on('ready', () => {
 		log(LogLevel.Info, 'Successfully connected to Discord');
